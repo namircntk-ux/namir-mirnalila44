@@ -1,0 +1,21 @@
+{
+  "name": "backend",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "hono": "^4.13.23"
+  },
+  "devDependencies": {
+    "wrangler": "^4.110.0"
+  },
+  "version": "1.0.0",
+  "description": "Backend ini menyediakan API inventaris laboratorium menggunakan Hono.js di\r Cloudflare Workers. Data contoh disimpan di memori dan akan kembali ke kondisi\r awal saat worker dimulai ulang.",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

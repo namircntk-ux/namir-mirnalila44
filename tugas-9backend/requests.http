@@ -1,0 +1,22 @@
+@baseUrl = http://localhost:8787
+
+### Buka halaman dashboard
+GET {{baseUrl}}/
+
+### Daftar semua barang
+GET {{baseUrl}}/api/inventaris
+
+### Detail barang dengan id 2
+GET {{baseUrl}}/api/inventaris/2
+
+### Detail barang yang tidak ditemukan (404)
+GET {{baseUrl}}/api/inventaris/999
+
+### Tambah barang baru
+POST {{baseUrl}}/api/inventaris
+Content-Type: application/json
+
+{
+  "nama": "Laptop",
+  "jumlah": 8
+}
